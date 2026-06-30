@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
+gseapy
+mygene
+networkx
+requests
+pillow
+

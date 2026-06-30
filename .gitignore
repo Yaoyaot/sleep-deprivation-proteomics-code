@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Local editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Raw data and generated outputs
+data/*
+!data/.gitkeep
+Tables/*
+!Tables/.gitkeep
+Figures/*
+!Figures/.gitkeep
+
+# Analysis caches and generated result files
+*.pkl
+*.csv
+*.xlsx
+*.png
+*.pdf
+*.pptx
+*.zip
+
