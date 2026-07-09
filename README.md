@@ -10,7 +10,7 @@ The repository contains code for:
 - representative and supplementary network analysis;
 - generation of manuscript figures and tables.
 
-Raw proteomics files, generated figures, manuscript drafts, cache files, and local IDE files are not included in this code release.
+Raw proteomics files, generated figures, and cache files are not included in this code release.
 
 ## Repository Layout
 
@@ -95,7 +95,6 @@ Some pathway and network scripts require precomputed GSEA cache files or online 
 
 ## Script Name Mapping
 
-The original working scripts were renamed for a cleaner public release:
 
 | Public script | Purpose |
 | --- | --- |
